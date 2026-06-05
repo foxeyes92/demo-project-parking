@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NYC ASP Suspension Holidays</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="badge">NYC 311</span>
+      <h1>Alternate Side Parking<br/><span class="accent">Suspension Holidays</span></h1>
+      <p class="subtitle">Days when alternate side parking rules are suspended in New York City.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="tabs" id="yearTabs"></div>
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Search a holiday (e.g. Christmas, Eid, Passover)…"
+        aria-label="Search holidays"
+      />
+    </section>
+
+    <section id="upcomingCard" class="upcoming" hidden>
+      <span class="upcoming-label">Next suspension</span>
+      <div class="upcoming-main">
+        <div class="upcoming-date" id="upcomingDate"></div>
+        <div class="upcoming-meta">
+          <div class="upcoming-name" id="upcomingName"></div>
+          <div class="upcoming-countdown" id="upcomingCountdown"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="holidayList" class="holiday-list"></section>
+
+    <p id="emptyState" class="empty" hidden>No holidays match your search.</p>
+  </main>
+
+  <footer class="footer container">
+    <p>Source: <a href="https://portal.311.nyc.gov/article/?kanumber=KA-01011" target="_blank" rel="noopener">NYC 311 (KA-01011)</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
